@@ -1,0 +1,99 @@
+/**
+ * Фиксированные размеры для всех картинок и иконок + object-fit: cover
+ * Чтобы при замене в ACF изображения не ломали вёрстку
+ */
+
+/* --- Блок «О нас» --- */
+.about__photo {
+  width: 100%;
+  height: 420px;
+  overflow: hidden;
+}
+.about__photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* --- Услуги (карточки) --- */
+.services__card {
+  min-height: 320px;
+}
+.services__card-img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+}
+.services__left .services__card-img {
+  height: 100%;
+  min-height: 400px;
+}
+
+/* --- Клуб Roland-Garros --- */
+.klub__photo {
+  width: 100%;
+  height: 480px;
+  overflow: hidden;
+}
+.klub__photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* --- Программы: карточки --- */
+.programs__card-img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+}
+
+/* --- Программы: иконки в блоках --- */
+.programs__item-img {
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+  object-position: left top;
+}
+
+/* --- Корты (слайдер) --- */
+.courts__photos-img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+}
+
+/* --- Преимущества (иконки) --- */
+.features__card-icon {
+  width: 56px;
+  height: 56px;
+  object-fit: contain;
+}
+
+/* --- Тренеры --- */
+.coaches__card-img {
+  width: 100%;
+  height: 360px;
+  object-fit: cover;
+}
+
+/* --- Турниры --- */
+.tournaments__card-img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+}
+
+/* --- Шапка: логотип --- */
+.header__logo img {
+  height: 44px;
+  width: auto;
+  object-fit: contain;
+}
+
+/* --- Подвал: логотип --- */
+.footer__logo-img {
+  height: 40px;
+  width: auto;
+  object-fit: contain;
+}
